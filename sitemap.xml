@@ -38,7 +38,7 @@
   </url>
   <url>
     <loc>https://xn--hxtx24e.xn--fiqs8s/tourism.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -622,6 +622,12 @@
   <url>
     <loc>https://xn--hxtx24e.xn--fiqs8s/tourism-caijianong.html</loc>
     <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+<url>
+    <loc>https://xn--hxtx24e.xn--fiqs8s/tourism-chengentang.html</loc>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
