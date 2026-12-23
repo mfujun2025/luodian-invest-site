@@ -38,7 +38,7 @@
   </url>
   <url>
     <loc>https://xn--hxtx24e.xn--fiqs8s/tourism.html</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -640,6 +640,12 @@
   <url>
     <loc>https://xn--hxtx24e.xn--fiqs8s/tourism-wangjiacun.html</loc>
     <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://xn--hxtx24e.xn--fiqs8s/tourism-huju.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
